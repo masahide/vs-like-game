@@ -1,0 +1,32 @@
+target_path	logical_name	kind	required	recommended_source	notes
+public/assets/characters/player_01.png	player_01	player	yes	Kenney Tiny Dungeon	プレイヤー。MVPでは1体で十分。方向アニメーションが無ければ単一スプライトでも可
+public/assets/enemies/enemy_zombie_01.png	enemy_zombie_01	enemy	yes	Kenney Tiny Dungeon	低速・低HPの序盤敵
+public/assets/enemies/enemy_skeleton_01.png	enemy_skeleton_01	enemy	yes	Kenney Tiny Dungeon	中速・中HPの敵
+public/assets/enemies/enemy_bat_01.png	enemy_bat_01	enemy	yes	Kenney Tiny Dungeon	高速・低HPの敵。該当がなければ小型モンスターを色替え
+public/assets/enemies/enemy_slime_01.png	enemy_slime_01	enemy	yes	Kenney Tiny Dungeon	低速・群れ用。該当がなければ小型敵を色替え
+public/assets/enemies/enemy_dragon_01.png	enemy_dragon_01	enemy	yes	Kenney Tiny Dungeon	高HP敵。該当がなければ大きめスプライトを2倍描画
+public/assets/bosses/boss_mini_01.png	boss_mini_01	boss	yes	Kenney Tiny Dungeon	10分で出すミニボス。通常敵の拡大でも可
+public/assets/bosses/boss_final_01.png	boss_final_01	boss	yes	Kenney Tiny Dungeon	20分ボス。通常敵とは色とサイズを明確に変える
+public/assets/gems/xp_gem_small.png	xp_gem_small	gem	yes	Kenney Tiny Dungeon	XP 1。色違いで可
+public/assets/gems/xp_gem_medium.png	xp_gem_medium	gem	yes	Kenney Tiny Dungeon	XP 5。色違いで可
+public/assets/gems/xp_gem_large.png	xp_gem_large	gem	yes	Kenney Tiny Dungeon	XP 20。色違いで可
+public/assets/weapons/weapon_holy_ray.png	weapon_holy_ray	weapon_icon	yes	Game-icons.net or Kenney Tiny Dungeon	白い光、十字、ビーム系アイコン
+public/assets/weapons/weapon_acid_bottle.png	weapon_acid_bottle	weapon_icon	yes	Game-icons.net or Kenney Tiny Dungeon	瓶、毒、液体アイコン
+public/assets/weapons/weapon_gatling.png	weapon_gatling	weapon_icon	yes	Game-icons.net	銃、弾丸、連射系アイコン
+public/assets/weapons/weapon_cannon.png	weapon_cannon	weapon_icon	yes	Game-icons.net	大砲、鉄球、爆発系アイコン
+public/assets/weapons/weapon_magic_mista.png	weapon_magic_mista	weapon_icon	yes	Game-icons.net or Kenney Particle Pack	霧、毒雲、煙アイコン
+public/assets/weapons/weapon_dragons_eye.png	weapon_dragons_eye	weapon_icon	yes	Game-icons.net	ドラゴン、目、雷系アイコン
+public/assets/projectiles/projectile_bullet.png	projectile_bullet	projectile	yes	Kenney Tiny Dungeon or procedural	ガトリング弾。円形描画でも可
+public/assets/projectiles/projectile_bottle.png	projectile_bottle	projectile	yes	Kenney Tiny Dungeon	アキッドボトル弾
+public/assets/effects/effect_holy_ray.png	effect_holy_ray	effect	yes	Kenney Particle Pack	白い直線、発光、ビーム系
+public/assets/effects/effect_acid_splash.png	effect_acid_splash	effect	yes	Kenney Particle Pack	円形爆発、煙、スプラッシュ系
+public/assets/effects/effect_muzzle_flash.png	effect_muzzle_flash	effect	yes	Kenney Particle Pack	発射時の小さい発光
+public/assets/effects/effect_cannon_swing.png	effect_cannon_swing	effect	yes	Kenney Particle Pack	円弧。画像がなければCanvasで扇形描画
+public/assets/effects/effect_magic_mist.png	effect_magic_mist	effect	yes	Kenney Particle Pack	煙、雲、霧系
+public/assets/effects/effect_chain_lightning.png	effect_chain_lightning	effect	yes	Kenney Particle Pack	雷、チェーンライトニング系
+public/assets/tiles/dungeon_tileset.png	dungeon_tileset	tileset	yes	Kenney Tiny Dungeon	背景。最初は1枚のタイルシート利用推奨
+public/assets/ui/ui_heart.png	ui_heart	ui	yes	Game-icons.net or Kenney Tiny Dungeon	HP表示
+public/assets/ui/ui_xp.png	ui_xp	ui	yes	Kenney Tiny Dungeon	経験値表示。ジェム流用で可
+public/assets/ui/ui_timer.png	ui_timer	ui	yes	Game-icons.net	タイマー表示
+public/assets/ui/ui_level.png	ui_level	ui	yes	Game-icons.net	レベル表示
+public/assets/ui/ui_restart.png	ui_restart	ui	no	Game-icons.net	リスタートボタン

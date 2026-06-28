@@ -1,0 +1,46 @@
+{
+  "project": "vampire-survivors-like-browser-mvp",
+  "assetPolicy": {
+    "primaryLicense": "CC0 preferred",
+    "allowCCBY": true,
+    "ccByNoticeRequired": true,
+    "avoid": ["CC BY-SA", "GPL assets", "unclear license", "AI-generated packs without clear rights"]
+  },
+  "sources": [
+    {
+      "id": "kenney_tiny_dungeon",
+      "name": "Kenney Tiny Dungeon",
+      "url": "https://kenney.nl/assets/tiny-dungeon",
+      "downloadUrl": "https://kenney.nl/media/pages/assets/tiny-dungeon/f8422efb44-1674742415/kenney_tiny-dungeon.zip",
+      "license": "Creative Commons CC0",
+      "useFor": ["player", "enemies", "bosses", "gems", "weapons", "items", "tiles"]
+    },
+    {
+      "id": "kenney_particle_pack",
+      "name": "Kenney Particle Pack",
+      "url": "https://kenney.nl/assets/particle-pack",
+      "downloadUrl": "https://www.kenney.nl/media/pages/assets/particle-pack/f8fe0f8cb8-1677578741/kenney_particle-pack.zip",
+      "license": "Creative Commons CC0",
+      "useFor": ["projectiles", "effects", "magic", "explosions", "lightning"]
+    },
+    {
+      "id": "game_icons",
+      "name": "Game-icons.net",
+      "url": "https://game-icons.net/",
+      "downloadUrl": "https://game-icons.net/archives/ffffff/transparent/game-icons.net.svg.zip",
+      "license": "Creative Commons Attribution 3.0",
+      "useFor": ["weapon icons", "level-up choices", "hud icons", "status icons"]
+    }
+  ],
+  "requiredLogicalAssets": {
+    "player": 1,
+    "normalEnemies": 5,
+    "bosses": 2,
+    "xpGems": 3,
+    "weaponIcons": 6,
+    "projectiles": 2,
+    "attackEffects": 6,
+    "tilesets": 1,
+    "uiIcons": 5
+  }
+}
