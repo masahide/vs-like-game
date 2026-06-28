@@ -1,0 +1,3 @@
+# Fetchされたアセット（再取得可能なので管理対象外）
+vs-like-mvp-assets/public/assets/raw/
+!vs-like-mvp-assets/public/assets/raw/.gitkeep
